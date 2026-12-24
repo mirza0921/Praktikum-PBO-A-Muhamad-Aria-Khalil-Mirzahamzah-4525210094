@@ -45,7 +45,7 @@ php artisan serve
 
 Pada saat `laravel new`, pertanyaan tentang starter kit dijawab **no**, dan frontend stack dipilih **Blade**.
 
-![Pertanyaan starter kit pada laravel new](img/instalasi-starter-kit.png)
+![Pertanyaan starter kit pada laravel new](starter/img/instalasi-starter-kit.png)
 
 Dependensi diinstal menggunakan `composer install`.
 
