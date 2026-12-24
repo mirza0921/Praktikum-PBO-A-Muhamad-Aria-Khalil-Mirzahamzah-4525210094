@@ -1,0 +1,62 @@
+### Daftar buku
+GET http://127.0.0.1:8000/api/buku/get
+
+### Daftar anggota
+GET http://127.0.0.1:8000/api/anggota/get
+
+### Daftar peminjaman
+GET http://127.0.0.1:8000/api/pinjam-buku/get
+
+### Tambah buku
+POST http://127.0.0.1:8000/api/buku/create
+Content-Type: application/json
+
+{
+  "isbn": "978-0000000001",
+  "nama_penulis": "Penulis Contoh",
+  "title": "Buku Contoh",
+  "jumlah_eksamplar": 5
+}
+
+### Ubah buku
+PATCH http://127.0.0.1:8000/api/buku/update/1
+Content-Type: application/json
+
+{
+  "isbn": "978-602-03-2478-4",
+  "nama_penulis": "Andrea Hirata",
+  "jumlah_eksamplar": 7
+}
+
+### Hapus buku
+DELETE http://127.0.0.1:8000/api/buku/delete/2
+
+### Tambah anggota
+POST http://127.0.0.1:8000/api/anggota/create
+Content-Type: application/json
+
+{
+  "id_anggota": "AGT-0100",
+  "nama_anggota": "Contoh Anggota"
+}
+
+### Pinjam buku
+POST http://127.0.0.1:8000/api/pinjam-buku/create
+Content-Type: application/json
+
+{
+  "id_anggota": 1,
+  "id_buku": 1,
+  "tanggal_pinjam": "2026-11-27"
+}
+
+### Kembalikan buku
+PATCH http://127.0.0.1:8000/api/pinjam-buku/update/1
+Content-Type: application/json
+
+{
+  "tanggal_pengembalian": "2026-11-28"
+}
+
+### Hapus peminjaman
+DELETE http://127.0.0.1:8000/api/pinjam-buku/delete/1
