@@ -49,17 +49,17 @@ Pada saat `laravel new`, pertanyaan tentang starter kit dijawab **no**, dan fron
 
 Dependensi diinstal menggunakan `composer install`.
 
-![Hasil composer install](img/instalasi-composer-install.png)
+![Hasil composer install](starter/img/instalasi-composer-install.png)
 
 <!-- TODO screenshot: hasil `php artisan migrate --seed` (semua migrasi DONE) -> img/instalasi-migrate-seed.png -->
 
 Server pengembangan dijalankan dengan `php artisan serve` dan dapat diakses di `http://127.0.0.1:8000`.
 
-![Hasil php artisan serve](img/instalasi-artisan-serve.png)
+![Hasil php artisan serve](starter/img/instalasi-artisan-serve.png)
 
 **Checkpoint:** `GET /api/buku/get` menampilkan daftar buku dalam bentuk JSON dengan status 200 OK.
 
-![GET daftar buku](img/api-get-daftar-buku.png)
+![GET daftar buku](starter/img/api-get-daftar-buku.png)
 
 ## Pengujian API Buku
 
@@ -74,23 +74,23 @@ Server pengembangan dijalankan dengan `php artisan serve` dan dapat diakses di `
 
 **Tambah buku.** Data yang tidak valid ditolak dengan status 422, yaitu ketika ISBN sudah dipakai dan judul dikosongkan.
 
-![POST buku gagal validasi](img/api-post-gagal.png)
+![POST buku gagal validasi](starter/img/api-post-gagal.png)
 
 Data yang valid berhasil disimpan dengan status 201 Created.
 
-![POST buku berhasil](img/api-post-berhasil.png)
+![POST buku berhasil](starter/img/api-post-berhasil.png)
 
 **Ubah buku.** Body yang kosong ditolak, karena `isbn`, `nama_penulis`, dan `jumlah_eksamplar` wajib diisi.
 
-![PATCH buku gagal validasi](img/api-patch-gagal.png)
+![PATCH buku gagal validasi](starter/img/api-patch-gagal.png)
 
 Data lengkap berhasil memperbarui buku.
 
-![PATCH buku berhasil](img/api-patch-berhasil.png)
+![PATCH buku berhasil](starter/img/api-patch-berhasil.png)
 
 **Hapus buku.**
 
-![DELETE buku berhasil](img/api-delete-berhasil.png)
+![DELETE buku berhasil](starter/img/api-delete-berhasil.png)
 
 ---
 
@@ -104,7 +104,7 @@ Permintaan yang ditelusuri adalah `GET /api/buku/get/{isbn}`.
 
 Daftar route yang ada diperoleh dari `php artisan route:list`. Belum ada route untuk mengambil **satu** buku berdasarkan ISBN, padahal method `show` sudah tersedia di `BukuController`.
 
-![Daftar route sebelum ditambah](img/sebelum-route-list.png)
+![Daftar route sebelum ditambah](starter/img/sebelum-route-list.png)
 
 **Yang diminta:**
 
